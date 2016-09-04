@@ -1,1 +1,1 @@
-Welcome to the arduino_drone wiki!
+이 드론 소프트웨어에 대한 자세한 이야기들을 올려놓는 곳입니다.
